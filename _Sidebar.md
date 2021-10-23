@@ -5,3 +5,4 @@
 
 ### **Plugin Usage**
 * [Commands & Permissions](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Commands_&_Permissions)
+  * [`/prefix`](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Commands_&_Permissions)
