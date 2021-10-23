@@ -2,8 +2,7 @@ You have 4 different options for incorporating colors.
 
 ## Default color codes
 The standard color codes are from minecraft and work as usual.<br>
-**Example:**
-`{prefix} &aYou reset your prefix.`
+**Example:** `{prefix} &aYou reset your prefix.` <br>
 ![Prefix Reset](https://i.imgur.com/EqHOTu9.png) <br>
 **[Minecraft color codes](https://www.digminecraft.com/lists/color_list_pc.php)**
 
