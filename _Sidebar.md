@@ -10,7 +10,7 @@
 
 ### **Setup**
 
-* [Installation](https://github.com/JustinSGD/ColoredPrefix-Wiki/Wiki/Installation)
-  * [Compatibility](https://github.com/JustinSGD/ColoredPrefix-Wiki/Wiki/Installation#compatibility)
-  * [Requirements](https://github.com/JustinSGD/ColoredPrefix-Wiki/Wiki/Installation#requirements)
-  * [Installation instructions](https://github.com/JustinSGD/ColoredPrefix-Wiki/Wiki/Installation#Installation_instructions)
+* [Installation](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Installation)
+  * [Compatibility](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Installation#compatibility)
+  * [Requirements](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Installation#requirements)
+  * [Installation instructions](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Installation#Installation_instructions)
