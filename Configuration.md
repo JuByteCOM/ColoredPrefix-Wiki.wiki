@@ -146,7 +146,7 @@ The `slot` is the position of the item in the inventory.
 The `headValue` is the metadata of a head. The headValue only needs to be set if you have specified _PLAYER_HEAD_ as the
 material. You can get head values ​​from [this](https://minecraft-heads.com/custom-heads) website.
 * ### `colors:`
-The `colors` are color codes, which you can set as you wish.
+The `colors` are [color codes](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Color_codes), which you can set as you wish.
 
 ***
 ## Inventory config
