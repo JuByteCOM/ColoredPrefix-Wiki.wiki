@@ -4,4 +4,4 @@
 * [Support](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki#support)
 
 ### **Plugin Usage**
-* [Commands & Permissions](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Commands-&-Permissions)
+* [Commands & Permissions](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Commands_&_Permissions)
