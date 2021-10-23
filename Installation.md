@@ -15,5 +15,5 @@ ColoredPrefix requires at least Java 8 or higher.
 2. Put the `ColoredPrefix.jar` in the plugins folder.
 3. Restart your server.
 4. Edit the config files according to your ideas.
-5. Select a database. [Storage setup](https://forum.minesucht.net)
+5. Select a database. [Storage setup](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Storage_setup)
 6. Restart your server and have a lot of fun with the plugin.
