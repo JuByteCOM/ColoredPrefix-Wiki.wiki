@@ -18,4 +18,4 @@ comes to designing them.
 
 ## Support
 
-![https://discord.gg/9p2gp4eWC5](https://discordapp.com/api/guilds/754742963661176914/widget.png?raw=true)
+![https://discord.gg/9p2gp4eWC5](https://discordapp.com/api/guilds/754742963661176914/widget.png?style=banner2)
