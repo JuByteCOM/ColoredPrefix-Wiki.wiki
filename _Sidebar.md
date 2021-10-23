@@ -14,3 +14,8 @@
   * [Compatibility](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Installation#compatibility)
   * [Requirements](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Installation#requirements)
   * [Installation instructions](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Installation#Installation_instructions)
+* [Storage setup](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Storage_setup)
+* [Configuration](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Configuration)
+  * [Messages config](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Messages_config)
+  * [Prefix config](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Prefix_config)
+  * [Inventory config](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Inventory_config)

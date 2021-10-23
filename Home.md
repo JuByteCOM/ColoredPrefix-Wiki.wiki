@@ -7,7 +7,7 @@ comes to designing them.
 
 + Server versions from 1.13 are supported
 + All messages and settings can be changed
-+ Caching of data from the database (Resource-saving)
++ Caching of data from the database
 + HexColor Support
 + Gradient Support
 + Tablist system
