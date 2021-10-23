@@ -9,3 +9,8 @@
   * [`/reloadconfig`](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Commands_&_Permissions#reloadconfig)
 
 ### **Setup**
+
+* [Installation](https://github.com/JustinSGD/ColoredPrefix-Wiki/Installation)
+  * [Compatibility](https://github.com/JustinSGD/ColoredPrefix-Wiki/Installation#compatibility)
+  * [Requirements](https://github.com/JustinSGD/ColoredPrefix-Wiki/Installation#requirements)
+  * [Installation instructions](https://github.com/JustinSGD/ColoredPrefix-Wiki/Installation#Installation_instructions)
