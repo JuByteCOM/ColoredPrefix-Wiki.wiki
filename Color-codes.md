@@ -15,7 +15,7 @@ Hex colors bring even more color into the game. You can use any color there is.<
 ***
 ## Gradient color codes
 Color gradients highlight texts and are magical.<br>
-**Example:** `{prefix} G:#00E40EYou reset your prefix.G:#6E0202`<br>
+**Example:** `{prefix} <G:#00E40E>You reset your prefix.</G:#6E0202>`<br>
 ![Prefix Reset](https://i.imgur.com/o1r1j1f.png) <br>
 To create a color gradient, you need the following shape type. `G:{hexColor}{text}G:{hexColor}`<br>
 To create color gradients for a prefix, add the following to [colors](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Configuration#colors). <br>
