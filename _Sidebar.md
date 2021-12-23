@@ -19,4 +19,4 @@
   * [Messages config](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Configuration#messages-config)
   * [Prefix config](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Configuration#prefix-config)
   * [Inventory config](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Configuration#inventory-config)
-* [Color codes](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Color_codes)
+* [Color codes](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Color-codes)
