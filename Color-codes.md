@@ -19,9 +19,9 @@ Color gradients highlight texts and are magical.<br>
 ![Prefix Reset](https://i.imgur.com/o1r1j1f.png) <br>
 To create a color gradient, you need the following shape type. `<G:#{hexColor}>{text}</G:#{hexColor}>`<br>
 To create color gradients for a prefix, add the following to [colors](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Configuration#colors). <br>
-![Gradient color](https://i.imgur.com/qgnAivn.png) <br>
+![Gradient color](https://i.imgur.com/ZhC6r2H.png) <br>
 **Ingame**<br>
-![Gradient prefix](https://i.imgur.com/ZhC6r2H.png)
+![Gradient prefix](https://i.imgur.com/SZsXzBf.png)
 ***
 ## Rainbow color
 The rainbow gradient is the eye-catcher. <br>
