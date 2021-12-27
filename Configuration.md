@@ -156,10 +156,19 @@ In this config you can edit the prefix inventory.
   "inventoryEntryMap": {
     "PrefixGUI": {
       "name": "&6Prefix-Auswahl",
-      "size": 54,
+      "size": 45,
+      "pages": 2,
       "fillInventory": true,
       "fillItemMaterial": "LIGHT_GRAY_STAINED_GLASS_PANE",
-      "fillItemName": "&7"
+      "fillItemName": "&7",
+      "previousItemMaterial": "PLAYER_HEAD",
+      "previousHeadValue": "MHF_ArrowLeft",
+      "previousName": "§8» &7Vorherige Seite",
+      "previousItemSlot": 37,
+      "nextItemMaterial": "PLAYER_HEAD",
+      "nextHeadValue": "MHF_ArrowRight",
+      "nextName": "&8» &7Nächste Seite",
+      "nextItemSlot": 45
     }
   }
 }
