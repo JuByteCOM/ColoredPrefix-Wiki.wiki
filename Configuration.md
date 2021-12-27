@@ -19,29 +19,25 @@ and paste a prefix path. <br>
     "enabled": true,
     "itemName": "&fPrefix zurücksetzen",
     "material": "BARRIER",
-    "slot": 38
+    "slot": 41
   },
   "prefixEntryList": [
     {
-      "name": "Regenbogen",
-      "itemName": "&c&lR&6&la&e&li&a&ln&b&lb&d&lo&c&lw &a&lP&b&lr&d&le&c&lf&6&li&e&lx",
+      "name": "Weißerprefix",
+      "itemName": "&f&lWeißer Prefix",
       "itemLore": [
-        "§7Vorschau: %prefix%",
+        "§7Vorschau: {prefix}",
         "&7",
-        "%availability%"
+        "{availability}"
       ],
-      "permission": "prefix.rainbow",
-      "material": "PLAYER_HEAD",
+      "permission": "prefix.weiß",
+      "material": "WHITE_STAINED_GLASS_PANE",
       "interval": 1,
-      "slot": 44,
-      "headValue": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTI0OTMyYmI5NDlkMGM2NTcxN2IxMjFjOGNkOWEyMWI2OWU4NmMwZjdlMzQyMWFlOWI4YzY0ZDhiOTkwZWI2MCJ9fX0=",
+      "page": 1,
+      "slot": 11,
+      "headValue": "none",
       "colors": [
-        "&c&l",
-        "&6&l",
-        "&e&l",
-        "&a&l",
-        "&b&l",
-        "&d&l"
+        "&f&l"
       ]
     }
   ]
@@ -56,47 +52,43 @@ and paste a prefix path. <br>
     "enabled": true,
     "itemName": "&fPrefix zurücksetzen",
     "material": "BARRIER",
-    "slot": 38
+    "slot": 41
   },
   "prefixEntryList": [
     {
-      "name": "Rainbow",
-      "itemName": "&c&lR&6&la&e&li&a&ln&b&lb&d&lo&c&lw &a&lP&b&lr&d&le&c&lf&6&li&e&lx",
+      "name": "Weißerprefix",
+      "itemName": "&f&lWeißer Prefix",
       "itemLore": [
-        "§7Vorschau: %prefix%",
+        "§7Vorschau: {prefix}",
         "&7",
-        "%availability%"
+        "{availability}"
       ],
-      "permission": "prefix.rainbow",
-      "material": "PLAYER_HEAD",
+      "permission": "prefix.weiß",
+      "material": "WHITE_STAINED_GLASS_PANE",
       "interval": 1,
-      "slot": 44,
-      "headValue": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTI0OTMyYmI5NDlkMGM2NTcxN2IxMjFjOGNkOWEyMWI2OWU4NmMwZjdlMzQyMWFlOWI4YzY0ZDhiOTkwZWI2MCJ9fX0=",
+      "page": 1,
+      "slot": 11,
+      "headValue": "none",
       "colors": [
-        "&c&l",
-        "&6&l",
-        "&e&l",
-        "&a&l",
-        "&b&l",
-        "&d&l"
+        "&f&l"
       ]
     },
     {
-      "name": "Doublered",
-      "itemName": "&4&lDo&c&lub&4&lle&c&lre&4&ld &c&lpr&4&lfi&c&lix",
+      "name": "Goldenerprefix",
+      "itemName": "&6Goldener Prefix",
       "itemLore": [
-        "§7Vorschau: %prefix%",
+        "§7Vorschau: {prefix}",
         "&7",
-        "%availability%"
+        "{availability}"
       ],
-      "permission": "prefix.doublered",
-      "material": "REDSTONE_ORE",
-      "interval": 2,
-      "slot": 46,
+      "permission": "prefix.gold",
+      "material": "ORANGE_STAINED_GLASS_PANE",
+      "interval": 1,
+      "page": 1,
+      "slot": 12,
       "headValue": "none",
       "colors": [
-        "&4&l",
-        "&c"
+        "&6"
       ]
     }
   ]
