@@ -7,20 +7,62 @@
 | /adminprefix showactive | Shows the active prefix of a player | prefix.admin | `<player>` | - |
 | /adminprefix give | Gives the player a prefix item that can be redeemed with a right-click | prefix.admin | `<player>`, `<prefix>` | - |
 
-## Index
-
-* [/prefix](https://jubyte.com)
-* [/reloadconfig](https://jubyte.com)
-
 ***
 
-### `/prefix`
+Sure, here it is:
 
-**Permission:** none<br>
-This command lets the player open an inventory in which he can activate the prefix of his choice.
-***
+## `/prefix`
 
-### `/reloadconfig`
+Opens the prefix selection inventory.
 
-**Permission:** command.reloadconfig <br>
-This command enables config changes to be adopted without restarting the server.
+**Permission:** None
+
+## `/reloadprefix`
+
+Reloads all plugin configs and messages.
+
+**Permission:** `command.reloadconfig`
+
+## `/adminprefix`
+
+Opens the admin prefix command overview.
+
+**Permission:** `prefix.admin`
+
+## `/adminprefix reset <player>`
+
+Resets the prefix of a player.
+
+**Permission:** `prefix.admin`
+
+**Required arguments:**
+
+- `<player>`: The name of the player to reset the prefix for.
+
+## `/adminprefix showactive <player>`
+
+Shows the active prefix of a player.
+
+**Permission:** `prefix.admin`
+
+**Required arguments:**
+
+- `<player>`: The name of the player to show the active prefix for.
+
+**Optional arguments:** None
+
+## `/adminprefix give <player> <prefix>`
+
+Gives the player a prefix item that can be redeemed with a right-click.
+
+**Permission:** `prefix.admin`
+
+**Required arguments:**
+
+- `<player>`: The name of the player to give the prefix item to.
+- `<prefix>`: The ID of the prefix to give.
+
+Note:
+
+Required arguments are marked with angle brackets - e.g. <required>.
+Optional arguments are marked with square brackets - e.g. [optional].
