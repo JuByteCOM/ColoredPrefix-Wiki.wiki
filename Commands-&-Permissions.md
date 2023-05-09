@@ -3,7 +3,7 @@
 | /prefix | Opens the prefix selection inventory | - | - | - |
 | /reloadprefix | Reloads all plugin configs and messages | command.reloadconfig | - | - |
 | /adminprefix | Opens the admin prefix command overview | prefix.admin | - | - |
-| /adminprefix reset | Resets the prefix of a player | prefix.admin | `<player>`e | - |
+| /adminprefix reset | Resets the prefix of a player | prefix.admin | `<player>` | - |
 | /adminprefix showactive | Shows the active prefix of a player | prefix.admin | `<player>` | - |
 | /adminprefix give | Gives the player a prefix item that can be redeemed with a right-click | prefix.admin | `<player>`, `<prefix>` | - |
 
