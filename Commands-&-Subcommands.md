@@ -8,9 +8,6 @@
 | [/adminprefix give](https://github.com/JuByteCOM/ColoredPrefix-Wiki/wiki/Commands-%26-Subcommands#adminprefix-give-player-prefix) | Gives the player a prefix item that can be redeemed with a right-click | prefix.admin | `<player>`, `<prefix>` | - |
 
 ***
-
-Sure, here it is:
-
 ## `/prefix`
 
 Opens the prefix selection inventory.
@@ -62,7 +59,7 @@ Gives the player a prefix item that can be redeemed with a right-click.
 - `<player>`: The name of the player to give the prefix item to.
 - `<prefix>`: The ID of the prefix to give.
 
-###
+***
 
 **Note:**
 - Required arguments are marked with angle brackets - e.g. `<required>`.
