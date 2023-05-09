@@ -1,11 +1,11 @@
 | Command | Description | Permission | Required arguments | Optional arguments |
 |---------|-------------|------------|--------------------|--------------------|
-| [/prefix](https://github.com/JuByteCOM/ColoredPrefix-Wiki/wiki/Commands-%26-Permissions#prefix) | Opens the prefix selection inventory | - | - | - |
-| [/reloadprefix](https://github.com/JuByteCOM/ColoredPrefix-Wiki/wiki/Commands-%26-Permissions#reloadprefix) | Reloads all plugin configs and messages | command.reloadconfig | - | - |
-| [/adminprefix](https://github.com/JuByteCOM/ColoredPrefix-Wiki/wiki/Commands-%26-Permissions#adminprefix) | Opens the admin prefix command overview | prefix.admin | - | - |
-| [/adminprefix reset](https://github.com/JuByteCOM/ColoredPrefix-Wiki/wiki/Commands-%26-Permissions#adminprefix-reset-player) | Resets the prefix of a player | prefix.admin | `<player>` | - |
-| [/adminprefix showactive](https://github.com/JuByteCOM/ColoredPrefix-Wiki/wiki/Commands-%26-Permissions#adminprefix-showactive-player) | Shows the active prefix of a player | prefix.admin | `<player>` | - |
-| [/adminprefix give](https://github.com/JuByteCOM/ColoredPrefix-Wiki/wiki/Commands-%26-Permissions#adminprefix-give-player-prefix) | Gives the player a prefix item that can be redeemed with a right-click | prefix.admin | `<player>`, `<prefix>` | - |
+| [/prefix](https://github.com/JuByteCOM/ColoredPrefix-Wiki/wiki/Commands-%26-Subcommands#prefix) | Opens the prefix selection inventory | - | - | - |
+| [/reloadprefix](https://github.com/JuByteCOM/ColoredPrefix-Wiki/wiki/Commands-%26-Subcommands#reloadprefix) | Reloads all plugin configs and messages | command.reloadconfig | - | - |
+| [/adminprefix](https://github.com/JuByteCOM/ColoredPrefix-Wiki/wiki/Commands-%26-Subcommands#adminprefix) | Opens the admin prefix command overview | prefix.admin | - | - |
+| [/adminprefix reset](https://github.com/JuByteCOM/ColoredPrefix-Wiki/wiki/Commands-%26-Subcommands#adminprefix-reset-player) | Resets the prefix of a player | prefix.admin | `<player>` | - |
+| [/adminprefix showactive](https://github.com/JuByteCOM/ColoredPrefix-Wiki/wiki/Commands-%26-Subcommands#adminprefix-showactive-player) | Shows the active prefix of a player | prefix.admin | `<player>` | - |
+| [/adminprefix give](https://github.com/JuByteCOM/ColoredPrefix-Wiki/wiki/Commands-%26-Subcommands#adminprefix-give-player-prefix) | Gives the player a prefix item that can be redeemed with a right-click | prefix.admin | `<player>`, `<prefix>` | - |
 
 ***
 
