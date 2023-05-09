@@ -5,8 +5,6 @@
 
 ### **Plugin Usage**
 * [Commands](https://github.com/JuByteCOM/ColoredPrefix-Wiki/wiki/Commands-&-Subcommands)
-  * [`/prefix`](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Commands_&_Permissions#prefix)
-  * [`/reloadconfig`](https://github.com/JustinSGD/ColoredPrefix-Wiki/wiki/Commands_&_Permissions#reloadconfig)
 
 ### **Setup**
 
