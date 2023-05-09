@@ -62,7 +62,6 @@ Gives the player a prefix item that can be redeemed with a right-click.
 - `<player>`: The name of the player to give the prefix item to.
 - `<prefix>`: The ID of the prefix to give.
 
-Note:
-
-Required arguments are marked with angle brackets - e.g. <required>.
-Optional arguments are marked with square brackets - e.g. [optional].
+**Note:**
+- Required arguments are marked with angle brackets - e.g. `<required>`.
+- Optional arguments are marked with square brackets - e.g. `[optional]`.
