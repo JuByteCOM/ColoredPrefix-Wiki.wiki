@@ -26,7 +26,7 @@ If you choose to use MySQL or MariaDB, you will need to set up a separate databa
 2. Grant the user the necessary privileges to access the database.
 3. Open the `database.yml` file located in the plugin directory.
 4. Set the `dialectName` to `'MySQL'`.
-5. Set the `DatabaseName` to the name of the database you created in step 1.
+5. Set the `DatabaseName` to the name of the database you created in mysql.
 6. Set the `Host`, `Port`, `User`, and `Password` to the corresponding values for your database.
 7. Save the file.
 
